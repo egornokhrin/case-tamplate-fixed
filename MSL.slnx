@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MSL/MSL.csproj" />
+  <Project Path="MSL.Tests/MSL.Tests.csproj" />
+</Solution>
